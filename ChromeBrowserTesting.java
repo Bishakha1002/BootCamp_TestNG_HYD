@@ -11,9 +11,9 @@ public class ChromeBrowserTesting {
 
 		ChromeDriver driver = new ChromeDriver();
 		driver.get("https://opensource-demo.orangehrmlive.com/");
-		//driver.manage().window().maximize();
+	    driver.manage().window().maximize();
 		
-		driver.manage().window().minimize();
+		//driver.manage().window().minimize();
 		String Title=driver.getTitle();
 		System.out.println(Title);
 		String URL = driver.getCurrentUrl();
